@@ -67,3 +67,4 @@ readings-2026-11-24.gz
 readings-2026-11-25.gz
 readings-2026-11-26.gz
 readings-2026-11-27.gz
+readings-2026-11-28.gz
