@@ -79,3 +79,4 @@ readings-2026-12-06.gz
 readings-2026-12-07.gz
 readings-2026-12-08.gz
 readings-2026-12-09.gz
+readings-2026-12-10.gz
